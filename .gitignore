@@ -1,0 +1,11 @@
+__pycache__/
+build/
+dist/
+*.spec
+.venv/
+*.exe
+*.log
+*.bak*
+*.a3d
+*.m3d
+*.cdw
